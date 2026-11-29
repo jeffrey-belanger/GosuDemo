@@ -38,7 +38,7 @@
         <dependency>
             <groupId>org.apache.logging.log4j</groupId>
             <artifactId>log4j-core</artifactId>
-            <version>2.14.1</version>
+            <version>2.25.4</version>
         </dependency>
 
         <!-- CVE-2022-42889 (Text4Shell) -->
@@ -52,28 +52,28 @@
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
-            <version>2.9.8</version>
+            <version>2.18.11</version>
         </dependency>
 
         <!-- CVE-2022-1471 (Unsafe deserialization RCE) -->
         <dependency>
             <groupId>org.yaml</groupId>
             <artifactId>snakeyaml</artifactId>
-            <version>1.30</version>
+            <version>2.0</version>
         </dependency>
 
         <!-- CVE-2015-6420 (Java object deserialization RCE) -->
         <dependency>
             <groupId>commons-collections</groupId>
             <artifactId>commons-collections</artifactId>
-            <version>3.2.1</version>
+            <version>3.2.2</version>
         </dependency>
 
         <!-- CVE-2022-22965 (Spring4Shell) -->
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-webmvc</artifactId>
-            <version>5.3.17</version>
+            <version>7.0.9</version>
         </dependency>
     </dependencies>
 
